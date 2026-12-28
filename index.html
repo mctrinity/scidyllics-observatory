@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<title>Scidyllics Observatory — Where curiosity becomes discovery</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header><a href="#home" class=brand><svg viewBox="0 0 50 50" fill="none" stroke="currentColor"><circle cx="25" cy="25" r="16"/><ellipse cx="25" cy="25" rx="26" ry="8" transform="rotate(-36 25 25)"/><path fill="currentColor" d="M25 13Q26 24 35 25Q26 26 25 37Q24 26 15 25Q24 24 25 13"/><circle cx="39" cy="9" r="2"/></svg>Scidyllics</a>
+<nav><a href="#home">Observatory</a><a href="#lab">Laboratory</a><a href="#notes">Field Notes</a><a href="#about">About</a>
+</nav>
+<button id=theme aria-label="Toggle light and dark mode">☼
+</button>
+</header>
+
+<main>
+<section id=home>
+<canvas id=sky>
+</canvas>
+<div class=intro><small>✦ &nbsp; Mary Ann Dizon’s observatory</small>
+<h1>Where curiosity<br>becomes<br><i>discovery.</i>
+</h1>
+<p>A personal laboratory for mathematics, code, and the patterns hiding in seemingly random things.
+</p><a class=cta href="#lab">Explore the laboratory &nbsp; ↘</a>
+</div>
+
+<div class=map>
+<canvas id=galaxy>
+</canvas>
+<button class=star style="left:26%;top:18%;--c:#af90ff" data-id=0>DataDuck
+</button>
+<button class=star style="left:69%;top:36%;--c:#70ffef" data-id=1>LuckyDuck
+</button>
+<button class=star style="left:31%;top:69%;--c:#ffc278" data-id=2>MarketDuck
+</button>
+</div>
+<div class=legend>SELECT A STAR TO EXPLORE
+<button id=pause aria-label="Pause galaxy">Ⅱ
+</button>
+</div>
+</section>
+
+<section id=lab><small>01 &nbsp; / &nbsp; Selected projects</small>
+<h2>The Laboratory
+</h2>
+<div id=list>
+</div>
+</section>
+
+<section id=walk><small>02 &nbsp; / &nbsp; Curiosity engine</small>
+<h2>Take a <i>random walk.</i>
+</h2>
+<p>Start at zero. Flip a fair virtual coin 100 times. Heads moves the line up one step, tails moves it down one. How often do you end up back at zero?
+</p>
+<canvas id=chart aria-label="Random walk with a dashed zero line">
+</canvas>
+<button class=cta id=run>Flip 100 coins &nbsp; ↻
+</button><span id=status aria-live=polite></span>
+</section>
+
+<section id=notes><small>03 &nbsp; / &nbsp; Field notes</small>
+<h2>Questions worth keeping
+</h2>
+<details>
+<summary>Can a shuffled market chart fool us?
+</summary>
+<p>Take a month of daily returns and shuffle the days. An investment still ends at the same value because the growth factors multiply in any order. But a week of dramatic swings might now look like isolated jolts. MarketDuck asks whether a model can spot that difference. Even if it can, predicting tomorrow’s return is a separate problem.
+</p>
+</details>
+<details>
+<summary>Why does a fair coin leave a crooked trail?
+</summary>
+<p>Each step has an equal chance of going up or down. The coin has no memory, so a long climb makes a fall no more likely. To finish at zero after 100 steps takes exactly 50 heads. Only about 8% of walks do that. Try a few rounds above.
+</p>
+</details>
+</section>
+
+<section id=about><small>04 &nbsp; / &nbsp; The curator</small>
+<h2>Hi, I’m Mary Ann.
+</h2>
+<p>I loved math in grade school. These days I use Python to revisit the questions that made it fun. Scidyllics is where I share experiments, write down what surprised me, and give my software projects duck names.
+</p><a class=cta href="https://github.com/mctrinity">Find me on GitHub ↗</a>
+</section>
+</main>
+
+<footer><a href="#home">Scidyllics ↑</a>
+<button id=duck aria-label="Discover a secret">🦆
+</button>
+</footer>
+
+<dialog id=info>
+<button class=close aria-label="Close" onclick="info.close()">×
+</button><small id=kind></small><h3 id=titleText></h3>
+<p id=desc>
+</p><a id=action class=cta></a>
+</dialog>
+
+<script src="app.js">
+</script>
+</body>
+</html>
