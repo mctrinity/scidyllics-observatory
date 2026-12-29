@@ -394,3 +394,51 @@ section:not(#home) {
 }
 
 }
+
+/* SO-002: Mobile responsiveness and touch targets */
+@media (max-width: 760px) {
+
+  /* Improve project star readability */
+  .star {
+    font-size: 14px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* Improve navigation touch targets */
+  nav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Improve interactive controls */
+  #theme,
+  #pause,
+  .close,
+  #duck {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep the rightmost star within small screens */
+  .star[data-id="1"] {
+    left: auto !important;
+    right: 2%;
+  }
+
+  /* Prevent navigation crowding */
+  nav {
+    gap: 4px;
+  }
+}
+
+/* Maintain clearance around the rotating galaxy */
+@media (max-width: 760px) {
+  .map {
+    margin-top: 24px;
+    margin-bottom: 70px;
+  }
+}
